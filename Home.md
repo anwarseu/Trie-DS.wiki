@@ -13,3 +13,6 @@
 <img width="1214" alt="11" src="https://github.com/anwarseu/Trie-DS/assets/16984558/7d71e004-974f-4e08-94ab-b7f6470d4c6a">
 <img width="1247" alt="12" src="https://github.com/anwarseu/Trie-DS/assets/16984558/ad0ac626-fe7d-4860-aceb-11c3f7752427">
 <img width="1053" alt="13" src="https://github.com/anwarseu/Trie-DS/assets/16984558/e5470190-4eb9-4fcb-baa5-0dd111b0ace0">
+
+# Longest Duplicate Substring
+
